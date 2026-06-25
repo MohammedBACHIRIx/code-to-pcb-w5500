@@ -1,0 +1,1753 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-06-25T18:44:41",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/4c944060-af4e-4100-a08d-8b9cde2b6836",
+            "violations": [
+                {
+                    "description": "Pins of type Output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 31 [XO, Output, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.6096
+                            },
+                            "uuid": "32b5936c-80f2-423a-9fea-918c07998306"
+                        },
+                        {
+                            "description": "Symbol U1 Pin 4 [-Vout, Power output, Line]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 0.2794
+                            },
+                            "uuid": "079574dd-2c35-4fad-9ef7-dee6fa14e7b5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 38 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.6604
+                            },
+                            "uuid": "a29f8444-5a7d-4a3f-80fe-2da5e54738ea"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 38 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.6604
+                            },
+                            "uuid": "a29f8444-5a7d-4a3f-80fe-2da5e54738ea"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 39 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.6858
+                            },
+                            "uuid": "58c549b6-df54-4d38-a462-943ee3633cc7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 39 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.6858
+                            },
+                            "uuid": "58c549b6-df54-4d38-a462-943ee3633cc7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 40 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.7112
+                            },
+                            "uuid": "14c0957f-7a27-4175-930b-804378034c8d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 40 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.7112
+                            },
+                            "uuid": "14c0957f-7a27-4175-930b-804378034c8d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 41 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.7366
+                            },
+                            "uuid": "7a216e25-50ed-4a89-a541-d1554c4e07b1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 41 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.7366
+                            },
+                            "uuid": "7a216e25-50ed-4a89-a541-d1554c4e07b1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 42 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.762
+                            },
+                            "uuid": "e35697e7-3221-4eae-a774-fa83416e7301"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 42 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.762
+                            },
+                            "uuid": "e35697e7-3221-4eae-a774-fa83416e7301"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 23 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.8128
+                            },
+                            "uuid": "19980902-99dc-4cf8-9680-f4a961b2e589"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 23 [RSVD, Input, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.8128
+                            },
+                            "uuid": "19980902-99dc-4cf8-9680-f4a961b2e589"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J2 Pin 9 [Pin_9, Passive, Line]",
+                            "pos": {
+                                "x": 0.2032,
+                                "y": 0.3048
+                            },
+                            "uuid": "63aebf38-cc7e-4fce-bf93-522287b060c3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol R6 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.8763
+                            },
+                            "uuid": "704405fb-04a6-4b7b-8019-bd616d99c432"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C7 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.1557
+                            },
+                            "uuid": "daefdc3c-7230-4833-b11d-ff32c7e3819a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C14 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.4605
+                            },
+                            "uuid": "3086a1e6-c6b0-40a7-a6ad-93400aee2956"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'N$1' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'N$1'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.6891
+                            },
+                            "uuid": "2e33317f-0c63-47e6-9473-7764de50fadf"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.6891
+                            },
+                            "uuid": "c43239bb-34be-429c-b3c3-c4dfe659645b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C21 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 1.7653
+                            },
+                            "uuid": "d479ba20-b4d2-431c-ac13-89d5c0864bac"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 24 [SPDLED, Output, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 0.6096
+                            },
+                            "uuid": "7c12df45-4ec6-4c65-94fe-2a2490cec19d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pins of type Output and Output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 25 [LINKLED, Output, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 0.635
+                            },
+                            "uuid": "9089259b-221d-4cfc-8ac0-2394ca125e10"
+                        },
+                        {
+                            "description": "Symbol U2 Pin 27 [ACTLED, Output, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 0.6858
+                            },
+                            "uuid": "d1352c2c-b08b-42de-adb7-73fd59ace0f5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 26 [DUPLED, Output, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 0.6604
+                            },
+                            "uuid": "00c550bf-d602-4021-bca8-0c66cd2fc8c3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pins of type Output and Output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 27 [ACTLED, Output, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 0.6858
+                            },
+                            "uuid": "d1352c2c-b08b-42de-adb7-73fd59ace0f5"
+                        },
+                        {
+                            "description": "Symbol U2 Pin 31 [XO, Output, Line]",
+                            "pos": {
+                                "x": 0.1016,
+                                "y": 0.6096
+                            },
+                            "uuid": "32b5936c-80f2-423a-9fea-918c07998306"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Output and Output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 22 [1V2O, Output, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 0.8128
+                            },
+                            "uuid": "87b8434c-16ba-4f4a-9f9b-db649569a904"
+                        },
+                        {
+                            "description": "Symbol U2 Pin 27 [ACTLED, Output, Line]",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 0.6858
+                            },
+                            "uuid": "d1352c2c-b08b-42de-adb7-73fd59ace0f5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol R7 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 0.8763
+                            },
+                            "uuid": "2efb0e69-cec9-40d6-a323-04fbcbc5ad83"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C8 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.1557
+                            },
+                            "uuid": "69624865-76f4-469f-9ac4-2ba16e84c29f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C15 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.4605
+                            },
+                            "uuid": "26d790a6-0f80-4492-b522-6b0c04cde9c7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'N$2' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'N$2'",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.6891
+                            },
+                            "uuid": "0921ec03-1251-4fc4-a765-ec03c39a449e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C22 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.7653
+                            },
+                            "uuid": "ddcdfb18-08cd-41a4-b641-37aca6ad7982"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin SH [Passive, Line]",
+                            "pos": {
+                                "x": 0.7112,
+                                "y": 0.3556
+                            },
+                            "uuid": "a9ec7247-3e02-4fa5-8c0f-40cea49e886e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 12 [Passive, Line]",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 0.1778
+                            },
+                            "uuid": "a6159396-474f-48f4-ba6f-a3056fcbff49"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 11 [Passive, Line]",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 0.2032
+                            },
+                            "uuid": "0f18ace6-59db-4664-9396-f74a9226e1d7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol J1 Pin 10 [Passive, Line]",
+                            "pos": {
+                                "x": 0.7874,
+                                "y": 0.3048
+                            },
+                            "uuid": "cad147f9-e899-44bb-bad2-f020135b9377"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol R1 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 0.5969
+                            },
+                            "uuid": "72bb8f3a-9aa3-407f-b1d2-5f4457300693"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C2 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 0.8763
+                            },
+                            "uuid": "04d90b9a-dc11-4456-81d2-043c9187121f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.0795
+                            },
+                            "uuid": "25e5f0e1-8820-473b-a472-22e91f5710f4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.0795
+                            },
+                            "uuid": "abd0420b-112f-4f4e-8f72-02cb24b5520b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C9 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.1557
+                            },
+                            "uuid": "7c3f8a07-1f5d-42b9-9130-1871f201b025"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.3843
+                            },
+                            "uuid": "4cf69616-26b6-486d-a7ee-ee33454fa536"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.3843
+                            },
+                            "uuid": "78adbccf-ecf8-4a3d-88c5-2e4088c10c86"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C16 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.4605
+                            },
+                            "uuid": "ca1534d5-be2e-43a4-8c29-1b6e42c6aeb0"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.6891
+                            },
+                            "uuid": "84686f08-dce1-436a-b035-2332b11d7926"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C23 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 0.889,
+                                "y": 1.7653
+                            },
+                            "uuid": "d028e230-bd8a-4353-ac54-d0998c5c7cff"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pins of type Power output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 4 [-Vout, Power output, Line]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 0.2794
+                            },
+                            "uuid": "079574dd-2c35-4fad-9ef7-dee6fa14e7b5"
+                        },
+                        {
+                            "description": "Symbol U1 Pin 6 [+Vout, Power output, Line]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 0.2286
+                            },
+                            "uuid": "04addf5e-3032-4220-98d2-d1ee183e39f7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol R2 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.5969
+                            },
+                            "uuid": "9de7d693-ccce-4f46-9ae5-aaee3972dc61"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'VCC_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'VCC_3V3'",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.8001
+                            },
+                            "uuid": "e12b997c-baff-43fa-acdc-ed2ed1b1e453"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C3 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 0.8763
+                            },
+                            "uuid": "b0fc5b78-21e8-471e-a4e8-752b8f38a784"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.0795
+                            },
+                            "uuid": "b542ece1-895e-4863-b093-b6e317942d16"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.0795
+                            },
+                            "uuid": "e08370f4-410a-4098-a5d8-bb40d89f8422"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C10 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.1557
+                            },
+                            "uuid": "065870c0-85b2-42b0-8182-62d6aec75977"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.3843
+                            },
+                            "uuid": "69b980bf-f409-4a1e-a6a9-130124a3c0df"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C17 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.4605
+                            },
+                            "uuid": "41c713e5-fadd-411c-9c1c-d6c8234c5fae"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.6891
+                            },
+                            "uuid": "3b38638d-c778-4bfa-8215-d904e1a70c44"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C24 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.7653
+                            },
+                            "uuid": "16d070a1-20a1-464e-8b94-a9f9088df98c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol R3 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.5969
+                            },
+                            "uuid": "8d84d802-7d7b-4873-ba65-8d0554c7bd33"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C4 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.8763
+                            },
+                            "uuid": "1ad1dadf-f77b-45bd-b2d6-285ccdf5ee15"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C11 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.1557
+                            },
+                            "uuid": "07641b64-d04d-43a1-aa04-c2b417106493"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.3843
+                            },
+                            "uuid": "34592820-fed1-428d-acdd-1ef49dffd1a8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'N$8' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'N$8'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.3843
+                            },
+                            "uuid": "6f30dccd-6746-4eae-9207-c2194f0f124d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C18 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.4605
+                            },
+                            "uuid": "66ee4bc6-612b-477b-8308-44e58ee4665b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pins of type Power output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 2 [VO, Power output, Line]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 0.254
+                            },
+                            "uuid": "40d36a95-88b6-4458-9c58-3fb42a53918e"
+                        },
+                        {
+                            "description": "Symbol U1 Pin 4 [-Vout, Power output, Line]",
+                            "pos": {
+                                "x": 0.9906,
+                                "y": 0.2794
+                            },
+                            "uuid": "079574dd-2c35-4fad-9ef7-dee6fa14e7b5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Hierarchical label 'W5500_INT_ISO' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'W5500_INT_ISO'",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 0.5207
+                            },
+                            "uuid": "4a3a34e2-65e3-44c7-b4f8-5ec9aed486b6"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 0.5207
+                            },
+                            "uuid": "e310b30b-f3a2-4698-8ee2-664697785e3c"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol R4 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 0.5969
+                            },
+                            "uuid": "ea032e37-b2e7-4538-a5c2-860f03cec4dd"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 0.8001
+                            },
+                            "uuid": "58541560-a96c-4e10-a714-caeca3eed4e7"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 0.8001
+                            },
+                            "uuid": "ada1c303-6ec8-4cec-a575-cb6bd4e5f650"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C5 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 0.8763
+                            },
+                            "uuid": "13a55819-a293-470b-8edb-8845b02f9e7a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 1.0795
+                            },
+                            "uuid": "41a219e0-3c1e-43e1-9f41-b61763f53c42"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C12 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 1.1557
+                            },
+                            "uuid": "7d4a874d-51fd-424a-af8b-4e06939a74d9"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'N$9' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'N$9'",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 1.3843
+                            },
+                            "uuid": "195995ad-3f0e-4e15-850c-86dfa5d5fea5"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 1.3843
+                            },
+                            "uuid": "f793b711-e887-4f56-8e51-5c70cb72666d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C19 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 1.8288,
+                                "y": 1.4605
+                            },
+                            "uuid": "9b2ad427-8ffc-4e67-abac-1ef862636a14"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'SPI_SCLK_ISO' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'SPI_SCLK_ISO'",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.2286
+                            },
+                            "uuid": "961face3-1a83-4416-a9e7-3ea9affbb5ff"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'SPI_MOSI_ISO' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'SPI_MOSI_ISO'",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.254
+                            },
+                            "uuid": "bfd3d27c-d3cc-4c76-8141-779094abbd7e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'SPI_CS_ISO' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'SPI_CS_ISO'",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.2794
+                            },
+                            "uuid": "2a1db9e8-8fcb-4551-baf2-ce8cbad2e314"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pins of type Output and Output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 12 [B3, Output, Line]",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.2794
+                            },
+                            "uuid": "5fe561ce-849b-47b3-999d-ccd9bd0e6f3b"
+                        },
+                        {
+                            "description": "Symbol U4 Pin 14 [B1, Output, Line]",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.2286
+                            },
+                            "uuid": "97951c4a-32f0-4ff4-a13b-5ea4ea4215ec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Hierarchical label 'SPI_MISO_ISO' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'SPI_MISO_ISO'",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.3048
+                            },
+                            "uuid": "4304aefb-5248-4d7a-b52e-0abf94d70757"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.3556
+                            },
+                            "uuid": "40dc5c17-5811-4b0f-8a49-a38b55563c15"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.3556
+                            },
+                            "uuid": "48e4a590-82f5-43ba-ade7-0187b76c4199"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'VCC_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'VCC_3V3'",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 0.1778
+                            },
+                            "uuid": "d805b804-5f00-49c8-9077-f3d51b174aa3"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'W5500_RST_HOST' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'W5500_RST_HOST'",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 0.2286
+                            },
+                            "uuid": "d9220aa2-bb9f-4f07-b18c-ba1d796bcdae"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'W5500_INT_HOST' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'W5500_INT_HOST'",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 0.2794
+                            },
+                            "uuid": "0d51c0d9-2c40-4cbc-8048-5b04e1d2e382"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'SPARE_HOST_OUT' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'SPARE_HOST_OUT'",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 0.3048
+                            },
+                            "uuid": "45845abf-5592-4e85-9d1f-3c04c3596459"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 0.5207
+                            },
+                            "uuid": "55f1de51-abaa-41e8-ab22-307d56eb9222"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'SPI_CS_ISO' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'SPI_CS_ISO'",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 0.5207
+                            },
+                            "uuid": "ce924b07-47bf-4157-b147-34fdb5d3ee3d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol R5 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 0.5969
+                            },
+                            "uuid": "687a1882-cfe4-43b8-95b0-81c5f8009486"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'VCC_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'VCC_3V3'",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 0.8001
+                            },
+                            "uuid": "87c9475a-4585-4b7a-8977-afd57357d890"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C6 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 0.8763
+                            },
+                            "uuid": "bbad347d-ec76-4948-86ad-9a7ee3c5bb72"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 1.0795
+                            },
+                            "uuid": "57cdfc61-acbb-4e27-8007-e0c0590801d1"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 1.0795
+                            },
+                            "uuid": "86c141c7-8530-48c5-9f53-da17b7f4120b"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C13 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 1.1557
+                            },
+                            "uuid": "d74627d0-67c9-4629-ab03-7fef8d94948d"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 1.3843
+                            },
+                            "uuid": "2c33147e-5fdb-4887-b12f-5b72e7590eee"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'N$10' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'N$10'",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 1.3843
+                            },
+                            "uuid": "98a2aabd-d108-4c00-bf7b-bd08fc40df43"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pin not connected",
+                    "items": [
+                        {
+                            "description": "Symbol C20 Pin 2 [Passive, Line]",
+                            "pos": {
+                                "x": 2.1336,
+                                "y": 1.4605
+                            },
+                            "uuid": "9aa009f3-036d-42d1-9b43-d05732352d6f"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.1524
+                            },
+                            "uuid": "d33b195b-3308-420e-86c2-a6c726219173"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_3V3' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.1778
+                            },
+                            "uuid": "0d663d50-1df6-4ac5-9550-c7284779cfde"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'W5500_RST_ISO' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'W5500_RST_ISO'",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.2286
+                            },
+                            "uuid": "cfaa1efc-43f3-489f-9b56-832174052f32"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Pins of type Output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 14 [B1, Output, Line]",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.2286
+                            },
+                            "uuid": "97951c4a-32f0-4ff4-a13b-5ea4ea4215ec"
+                        },
+                        {
+                            "description": "Symbol U6 Pin 2 [VO, Power output, Line]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 0.254
+                            },
+                            "uuid": "40d36a95-88b6-4458-9c58-3fb42a53918e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Hierarchical label 'W5500_INT_ISO' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'W5500_INT_ISO'",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.2794
+                            },
+                            "uuid": "be6542b1-1afa-460e-a978-2b32cca28892"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.3048
+                            },
+                            "uuid": "d70ef199-9bdb-444a-9a3a-f5fa8d51c2a4"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.3556
+                            },
+                            "uuid": "3f61cf93-00f1-4359-a72e-768776fc3b1e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Hierarchical label 'ISO_GND' in root sheet cannot be connected to non-existent parent sheet",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.3556
+                            },
+                            "uuid": "d612f56d-eb64-4358-8dd2-780d548d6558"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_connected"
+                },
+                {
+                    "description": "Both GND and VCC_5V are attached to the same items; GND will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR006 Pin 1 [Power input, Line]",
+                            "pos": {
+                                "x": 1.7272,
+                                "y": 0.3556
+                            },
+                            "uuid": "3f489984-b0ee-4d88-9240-66d74919b110"
+                        },
+                        {
+                            "description": "Hierarchical Label 'VCC_5V'",
+                            "pos": {
+                                "x": 1.1176,
+                                "y": 0.254
+                            },
+                            "uuid": "45f05f94-4500-40ce-abbf-dd2eddf75839"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "Both ISO_3V3 and ISO_GND are attached to the same items; ISO_3V3 will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'ISO_3V3'",
+                            "pos": {
+                                "x": 0.2794,
+                                "y": 0.254
+                            },
+                            "uuid": "68ef9075-5fb7-4b21-8c0e-b86777c08004"
+                        },
+                        {
+                            "description": "Hierarchical Label 'ISO_GND'",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.3302
+                            },
+                            "uuid": "ddfc3a7a-2136-48b7-9b9a-93cb105968f4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "Pin GND2 not connected to ground net",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 15 [GND2, Power input, Line]",
+                            "pos": {
+                                "x": 1.9304,
+                                "y": 0.3556
+                            },
+                            "uuid": "603de503-5fb0-444b-a670-0a67a9200653"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "ground_pin_not_ground"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'SPARE_HOST_OUT'",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 0.3048
+                            },
+                            "uuid": "45845abf-5592-4e85-9d1f-3c04c3596459"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Hierarchical Label 'SPARE_ISO_OUT'",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.254
+                            },
+                            "uuid": "d7957406-9625-4fb5-b7a6-8e417f683f17"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Pin GND2 not connected to ground net",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 15 [GND2, Power input, Line]",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 0.3556
+                            },
+                            "uuid": "55a523e3-7d73-40ec-bfa0-cb3d613fa4b3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "ground_pin_not_ground"
+                }
+            ]
+        }
+    ],
+    "source": "W5500_Board.kicad_sch"
+}

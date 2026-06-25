@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+
+# VS Code / IDEs
+.history/
+.vscode/
+.idea/
+
+# KiCad temporary/local files
+*.kicad_prl
+*-backups/
+*.bak
+*_bak
+*~
+fp-info-cache

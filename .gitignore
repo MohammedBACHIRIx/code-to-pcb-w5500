@@ -17,5 +17,6 @@ ENV/
 *-backups/
 *.bak
 *_bak
+*.lck
 *~
 fp-info-cache

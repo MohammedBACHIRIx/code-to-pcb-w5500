@@ -24,7 +24,7 @@ The telemetry node bridges local SPI communications to a Wiznet W5500 Ethernet c
 
 ```mermaid
 graph TD
-    subgraph Host Domain [Host System Domain (Non-Isolated)]
+    subgraph Host Domain ["Host System Domain (Non-Isolated)"]
         J2[2x5 Pin Host Header] -->|VCC_5V| U5[Host LDO: AMS1117-3.3]
         U5 -->|VCC_3V3| U3_A[Si8641 Side A]
         U5 -->|VCC_3V3| U4_A[Si8642 Side A]
@@ -33,13 +33,13 @@ graph TD
         GND[GND Plane]
     end
 
-    subgraph Isolation Barrier [8mm creepage & clearance gap]
+    subgraph Isolation Barrier ["8mm creepage & clearance gap"]
         U3_A -.-|Galvanic Isolation| U3_B[Si8641 Side B]
         U4_A -.-|Galvanic Isolation| U4_B[Si8642 Side B]
         U1[DC-DC: Mornsun B0505S-1WR3] -.-|Power Isolation| U1_Out[Isolated 5V]
     end
 
-    subgraph Isolated Domain [Network Domain (Isolated)]
+    subgraph Isolated Domain ["Network Domain (Isolated)"]
         U1_Out -->|ISO_5V| U6[Isolated LDO: AMS1117-3.3]
         U6 -->|ISO_3V3| U3_B
         U6 -->|ISO_3V3| U4_B
